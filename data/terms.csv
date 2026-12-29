@@ -1,0 +1,11 @@
+n,exact_count,status
+1,1,OEIS benchmark
+2,3,OEIS benchmark
+3,27,OEIS benchmark
+4,1083,OEIS benchmark
+5,296081,OEIS benchmark
+6,696779523,OEIS benchmark
+7,16503494334993,OEIS benchmark
+8,3439079361325736243,OEIS benchmark
+9,6939097800033895442470737,independent calculation
+10,121040215950296718995771508111153,independent calculation

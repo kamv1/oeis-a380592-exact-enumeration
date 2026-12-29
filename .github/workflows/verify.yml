@@ -1,0 +1,23 @@
+name: Verify exact terms
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+    inputs:
+      include_n10:
+        description: Verify the longer n=10 computation as well
+        type: boolean
+        default: false
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify n=1 through 9
+        run: python3 verify.py --max-n 9
+      - name: Verify n=10 (optional)
+        if: github.event_name == 'workflow_dispatch' && inputs.include_n10
+        run: python3 verify.py --min-n 10 --max-n 10

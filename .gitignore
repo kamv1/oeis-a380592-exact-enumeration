@@ -1,0 +1,6 @@
+a380592
+a380592.exe
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+verification.json
