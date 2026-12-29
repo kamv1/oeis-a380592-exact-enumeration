@@ -14,6 +14,18 @@ This open computational research project derives and implements an exact integer
 
 **[Scientific research note (English)](docs/RESEARCH_NOTE.md)** · **[Bilimsel özet (Türkçe)](docs/BILIMSEL_OZET_TR.md)** · **[Citation metadata](CITATION.cff)** · **[References (BibTeX)](REFERENCES.bib)**
 
+## Research roadmap — n=14 first, then n=23
+
+The experimental hybrid combines exact residual-score DP, weighted-permutation endpoint recurrences, stronger feasibility bounds, dense small-league coefficient tables, a separate roots-of-unity/CRT implementation and independently computed prime-order action congruences. **The first milestone is a complete a(14); the longer-term target is a(23).** The new integer and state representation can encode n≤23, but full enumeration at those sizes has not been achieved.
+
+- [Road to n=14 → n=23: experimental code, status and instructions](experimental/README.md)
+- [Hybrid mathematical methods, proofs and literature](docs/HYBRID_METHOD.md)
+- [Numerical validation and certificate protocol](docs/VALIDATION.md)
+- [Partial exact score results](experimental/results/partial_scores.csv) and [independent congruence table](experimental/results/prime_congruences.csv)
+- [Resumable score-shard runner](experimental/run_shards.py): no automatic time or memo-state limit; optional user-selected budgets.
+
+**Current progress:** n=11 has 7/11 exact score coefficients; n=14 has 4/14 (p=26,27,28,39); n=23 has two exact low-score coefficients. Full totals for these three n are not reported. Full n=9 and n=10 spectra were reproduced by the hybrid.
+
 ## Exact results
 
 | Teams | Number of equal-point outcomes |

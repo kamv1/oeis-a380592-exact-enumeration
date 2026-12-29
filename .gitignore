@@ -4,3 +4,9 @@ __pycache__/
 .ipynb_checkpoints/
 *.pyc
 verification.json
+
+/hybrid
+/hybrid.exe
+/shard_results/
+/n14_results/
+/n23_results/

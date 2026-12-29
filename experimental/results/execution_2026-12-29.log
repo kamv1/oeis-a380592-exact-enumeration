@@ -1,0 +1,141 @@
+=== baseline9 ===
+n=9 score=16 count=1 states=7 elapsed=0.000233384s
+n=9 score=17 count=53231104 states=223 elapsed=0.0110942s
+n=9 score=18 count=1095731251521760 states=7609 elapsed=0.201178s
+n=9 score=19 count=140771973870352448512 states=26906 elapsed=0.69426s
+n=9 score=20 count=230458914546555229231984 states=63603 elapsed=2.50406s
+n=9 score=21 count=5447852398374665336286208 states=93852 elapsed=4.24227s
+n=9 score=22 count=1259626299678314393779072 states=120593 elapsed=5.78024s
+n=9 score=23 count=1019396706537123610624 states=127261 elapsed=6.21584s
+n=9 score=24 count=17658221702361472 states=127352 elapsed=6.21869s
+TOTAL 6939097800033895442470737
+
+=== hybrid9 ===
+n=9 score=16 count=1 states=0 elapsed=0.42811s
+n=9 score=17 count=53231104 states=0 elapsed=0.42826s
+n=9 score=18 count=1095731251521760 states=1180 elapsed=0.448962s
+n=9 score=19 count=140771973870352448512 states=6611 elapsed=0.63488s
+n=9 score=20 count=230458914546555229231984 states=23912 elapsed=1.46339s
+n=9 score=21 count=5447852398374665336286208 states=44752 elapsed=2.93204s
+n=9 score=22 count=1259626299678314393779072 states=61217 elapsed=4.02469s
+n=9 score=23 count=1019396706537123610624 states=62445 elapsed=4.0791s
+n=9 score=24 count=17658221702361472 states=62512 elapsed=4.07942s
+TOTAL 6939097800033895442470737
+memo_hits=11572136 dfs_calls=61573974 leaf_calls=21645678
+
+=== hybrid10 ===
+n=10 score=18 count=1 states=0 elapsed=0.791227s
+n=10 score=19 count=1064630304 states=0 elapsed=0.79145s
+n=10 score=20 count=690240378701869056 states=3143 elapsed=0.944585s
+n=10 score=21 count=1718462764101930309249024 states=19720 elapsed=2.99786s
+n=10 score=22 count=46299140655002382331996927416 states=91538 elapsed=18.8902s
+n=10 score=23 count=18443945842129739314950234377472 states=197559 elapsed=54.895s
+n=10 score=24 count=98554753370161459773969644097888 states=330331 elapsed=107.673s
+n=10 score=25 count=3994902492328947617055551342592 states=408356 elapsed=143.81s
+n=10 score=26 count=313385988342345317040352248 states=413681 elapsed=144.59s
+n=10 score=27 count=569773219836965265152 states=413823 elapsed=144.592s
+TOTAL 121040215950296718995771508111153
+memo_hits=255797379 dfs_calls=946115607 leaf_calls=337598244
+
+=== hybrid11 ===
+n=11 score=20 count=1 states=0 elapsed=0.584338s
+n=11 score=21 count=23421635840 states=0 elapsed=0.584577s
+n=11 score=22 count=529138532642074754040 states=7221 elapsed=1.14965s
+n=11 score=23 count=27398785734612801550041169920 states=50354 elapsed=18.4383s
+n=11 score=24 count=12589663263743716687621792337335920 states=291326 elapsed=176.352s
+INCOMPLETE: time budget exhausted; no total for requested interval
+
+=== hybrid11_high ===
+n=11 score=29 count=401050494600588509333705182412800 states=81087 elapsed=19.7124s
+n=11 score=30 count=69280070663388783890248448 states=81804 elapsed=19.7184s
+TOTAL 401050563880659172722489072661248
+memo_hits=10816005 dfs_calls=198409100 leaf_calls=67461866
+
+=== baseline11_low ===
+n=11 score=22 count=529138532642074754040 states=46004 elapsed=8.45305s
+n=11 score=23 count=27398785734612801550041169920 states=250491 elapsed=62.8134s
+TOTAL 27398786263751334192115923960
+
+=== hybrid14 ===
+n=14 score=26 count=1 states=0 elapsed=1.0202s
+n=14 score=27 count=409223147944832 states=0 elapsed=1.02036s
+n=14 score=28 count=658159334825336030020572328064 states=57474 elapsed=47.8956s
+SCOPE partial scores=26..28
+TOTAL 658159334825336439243720272897
+memo_hits=15162099 dfs_calls=595905396 leaf_calls=249538089
+
+=== hybrid_verification ===
+n=1: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=1: 1 PASS
+n=2: exact Fourier-CRT spectrum matched (modulus 999999761)
+n=2: 3 PASS
+n=3: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=3: 27 PASS
+n=4: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=4: 1083 PASS
+n=5: exact Fourier-CRT spectrum matched (modulus 999999172000147987)
+n=5: 296081 PASS
+n=6: exact Fourier-CRT spectrum matched (modulus 999999640000028431)
+n=6: 696779523 PASS
+n=7: 16503494334993 PASS
+n=8: 3439079361325736243 PASS
+n=9: 6939097800033895442470737 PASS
+n=11: endpoint-only {20: 1, 21: 23421635840}; no full count asserted
+n=23: endpoint-only {44: 1, 45: 62132127723530503553171603456}; no full count asserted
+Hybrid validation passed.
+
+=== hybrid14_high ===
+n=14 score=39 count=377362438996731353329256282026362716827887616 states=8900 elapsed=2.20261s
+SCOPE partial scores=39..39
+TOTAL 377362438996731353329256282026362716827887616
+memo_hits=615452 dfs_calls=1986543 leaf_calls=626200
+
+=== final_verification_before_cli_change ===
+n=1: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=1: 1 PASS
+n=2: exact Fourier-CRT spectrum matched (modulus 999999761)
+n=2: 3 PASS
+n=3: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=3: 27 PASS
+n=4: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=4: 1083 PASS
+n=5: exact Fourier-CRT spectrum matched (modulus 999999172000147987)
+n=5: 296081 PASS
+n=6: exact Fourier-CRT spectrum matched (modulus 999999640000028431)
+n=6: 696779523 PASS
+n=7: 16503494334993 PASS
+n=8: 3439079361325736243 PASS
+n=9: 6939097800033895442470737 PASS
+n=11: endpoint-only {20: 1, 21: 23421635840}; no full count asserted
+n=23: endpoint-only {44: 1, 45: 62132127723530503553171603456}; no full count asserted
+Hybrid validation passed.
+
+=== shard_test_before_cli_change ===
+n=3, p=4: COMPLETE
+n=3, p=5: COMPLETE
+n=3, p=6: COMPLETE
+{
+  "n": 3,
+  "source_sha256": "4cf94c63e69ba41c2552805b880594da3549459b99a60f1311ff1cd3dd7ce638",
+  "completed_scores": {
+    "4": "1",
+    "5": "16",
+    "6": "10"
+  },
+  "missing_scores": [],
+  "status": "complete",
+  "total": "27"
+}
+
+=== hybrid_mod9 ===
+n=9 score=21 residue=814608322 states=33188 elapsed=2.99492s
+SCOPE partial scores=21..21
+TOTAL_MOD 814608322 modulus=1000000007
+memo_hits=4997682 dfs_calls=27981115 leaf_calls=9742230
+
+=== hybrid_mod14 ===
+n=14 score=28 residue=27298613 states=57474 elapsed=38.3002s
+SCOPE partial scores=28..28
+TOTAL_MOD 27298613 modulus=1000000007
+memo_hits=15162099 dfs_calls=595905396 leaf_calls=249538089
+

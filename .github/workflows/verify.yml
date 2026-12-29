@@ -20,6 +20,12 @@ jobs:
         run: python3 verify.py --max-n 9
       - name: Independent scientific cross-checks
         run: python3 tests/scientific_checks.py
+      - name: Experimental hybrid and independent Fourier-CRT regression
+        run: python3 experimental/verify_hybrid.py --max-n 7 --fourier-n 6
+      - name: Verify research orbit congruences and partial data
+        run: python3 experimental/check_results.py
+      - name: Modular arithmetic CRT reconstruction regression
+        run: python3 experimental/verify_modular.py --n 6 --score 14 --expected 189018650
       - name: Verify n=10 (optional)
         if: github.event_name == 'workflow_dispatch' && inputs.include_n10
         run: python3 verify.py --min-n 10 --max-n 10

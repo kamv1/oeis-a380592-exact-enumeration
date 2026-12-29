@@ -29,3 +29,7 @@ n=9 sonucu Mete tarafından bildirilen aday sayı ile tam olarak örtüşmektedi
 - n=9 için 9 ve 7 modüllerinde takım permütasyonlarının sabit nokta sayımı. Bu kontroller gerekli koşullardır; tek başlarına tüm basamakları ispatlamaz.
 
 **Bilimsel statü:** Açık kaynak, tekrar üretilebilir hesaplama ve matematiksel yöntem raporu. Hakemli yayın veya OEIS tarafından kabul edilmiş yeni terim iddiası değildir. Başka araştırmacıların tam sayımı farklı algoritmalarla yeniden üretmesi teşvik edilmektedir. Yöntemin ayrıntıları, kanıtlar, deneysel bulgular ve kaynakça [İngilizce bilimsel araştırma notunda](RESEARCH_NOTE.md), hesaplama adımları [kullanım kılavuzunda](USER_MANUAL.md) yer alır.
+
+## Yeni araştırma hedefi: n=14, ardından n=23
+
+Hibrit tam sayım motoru, yeni kesin gerekli koşullar, bağımsız kök-birlikleri/Çin kalan teoremi testi, asal mertebeli sabit nokta sayımı ve tamamlanan puan dilimlerini kaydeden işletim aracı eklenmiştir. İlk hedef n=14 toplamını hesaplamaktır. n=14 için 26, 27, 28 ve 39 ortak puanlı liglerin kesin alt toplamları bulunmuş; mod 7 ve mod 13 bağımsız kontrolleriyle uyum görülmüştür. Diğer on puan dilimi henüz tamamlanmamıştır. n=23 için sadece ilk iki puan dilimi hesaplanmıştır. Araştırma aracında otomatik süre sınırı yoktur; isteyen kullanıcı isteğe bağlı sınır belirleyebilir. [Araştırma yol haritası](../experimental/README.md) ve [matematiksel yöntem](HYBRID_METHOD.md).

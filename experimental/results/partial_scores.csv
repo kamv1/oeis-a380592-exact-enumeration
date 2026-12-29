@@ -1,0 +1,14 @@
+n,common_points,exact_count,evidence
+11,20,1,exact endpoint/weighted derangement
+11,21,23421635840,exact endpoint/weighted derangement
+11,22,529138532642074754040,hybrid DP and extended baseline recurrence
+11,23,27398785734612801550041169920,hybrid DP and extended baseline recurrence
+11,24,12589663263743716687621792337335920,hybrid exact DP
+11,29,401050494600588509333705182412800,hybrid exact DP
+11,30,69280070663388783890248448,hybrid DP and OEIS A007080
+14,26,1,exact endpoint/weighted derangement
+14,27,409223147944832,exact endpoint/weighted derangement
+14,28,658159334825336030020572328064,hybrid exact DP
+14,39,377362438996731353329256282026362716827887616,hybrid exact DP and OEIS A007080
+23,44,1,exact all-draw endpoint
+23,45,62132127723530503553171603456,exact weighted derangement
