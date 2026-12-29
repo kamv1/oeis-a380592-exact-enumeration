@@ -48,6 +48,21 @@ def main():
         raise AssertionError("certificate source hash mismatch")
     print(f"PASS n={n}, p={p}: five-prime arithmetic certificate reconstructs {value}") 
     print("Recorded residues have been checked and reconstructed; rerun modular computations to independently reproduce them.")
+    p38=json.loads((HERE/"results/n14_p38_degree_certificate.json").read_text())
+    n,p=p38["n"],p38["common_points"]
+    cross=p38["cross_check"]
+    if int(p38["count"])!=published[n,p] or cross["count"]!=p38["count"] or not cross["match"]:
+        raise AssertionError("degree-vs-scalar certificate mismatch")
+    if p38["source_sha256"]!=hashlib.sha256((HERE/"degree_spectrum.cpp").read_bytes()).hexdigest():
+        raise AssertionError("degree engine source hash mismatch")
+    if cross["source_sha256"]!=hashlib.sha256((HERE/"hybrid_mindraw.cpp").read_bytes()).hexdigest():
+        raise AssertionError("minimum-draw engine source hash mismatch")
+    for evidence in (p38,cross):
+        import re
+        match=re.search(r"^n=14 score=38 count=(\d+)",evidence["output"],re.M)
+        if not match or match[1]!=p38["count"]:raise AssertionError("count missing from raw output")
+    print("PASS n=14, p=38: degree-vs-scalar certificate records and hashes match")
+
 
 if __name__=="__main__":
     main()

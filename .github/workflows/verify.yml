@@ -26,6 +26,8 @@ jobs:
         run: python3 experimental/check_results.py
       - name: Modular arithmetic CRT reconstruction regression
         run: python3 experimental/verify_modular.py --n 6 --score 14 --expected 189018650
+      - name: Degree-spectrum and root-checkpoint regression
+        run: python3 experimental/verify_extensions.py --max-n 8
       - name: Verify n=10 (optional)
         if: github.event_name == 'workflow_dispatch' && inputs.include_n10
         run: python3 verify.py --min-n 10 --max-n 10

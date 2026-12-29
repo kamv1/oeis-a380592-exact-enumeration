@@ -60,6 +60,10 @@ These imply N_14(28)≡65 (mod 91). Many other integers satisfy this condition, 
 
 Their product is 999999649000044501997649558037241001391982409, greater than the rigorous score-specific bound. CRT reconstruction is exactly 658159334825336030020572328064, matching the multi-limb count, all decimal digits. [Machine-readable certificate with raw outputs and source SHA-256](../experimental/results/n14_p28_crt_certificate.json). Any independently obtained residues from those primes determine at most one nonnegative integer within the bound. The completed recursive modular computations check arithmetic against the multi-limb result; it still shares the combinatorial recurrence. For the strongest possible verification, compute the residues via an independent coefficient extraction algorithm.
 
+### New cross-check: n=14, p=38
+
+The degree-spectrum engine and forced-minimum-draw scalar engine both computed exactly 4260671198746540853546885757527114881089959295164127824. The former explicitly tracks wins and losses; the latter tracks scores, using the rigorously forced minimum draw quotas. They are distinct state implementations of related exact elimination recurrences. The independent fixture-orbit residues 4 mod 7 and 0 mod 13 agree. See [both raw executions and source hashes](../experimental/results/n14_p38_degree_certificate.json).
+
 ## 4. Reproducible commands
 
 ```bash

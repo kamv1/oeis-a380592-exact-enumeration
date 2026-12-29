@@ -24,7 +24,7 @@ The experimental hybrid combines exact residual-score DP, weighted-permutation e
 - [Partial exact score results](experimental/results/partial_scores.csv) and [independent congruence table](experimental/results/prime_congruences.csv)
 - [Resumable score-shard runner](experimental/run_shards.py): no automatic time or memo-state limit; optional user-selected budgets.
 
-**Current progress:** n=11 has 7/11 exact score coefficients; n=14 has 4/14 (p=26,27,28,39); n=23 has two exact low-score coefficients. Full totals for these three n are not reported. Full n=9 and n=10 spectra were reproduced by the hybrid. For n=14, p=28, five separate modular arithmetic runs and CRT reconstructed the full coefficient exactly; [numeric certificate](experimental/results/n14_p28_crt_certificate.json). The five runs reuse the recurrence, so they are an arithmetic cross-check, not a distinct full counting algorithm.
+**Current progress:** n=11 has 7/11 exact score coefficients; n=14 has 5/14 (p=26,27,28,38,39); n=23 has two exact low-score coefficients. Full totals for these three n are not reported. Two exact state models (win-loss degree spectrum and forced-minimum-draw scalar scores) matched p=38, also passing independent mod 7 and 13 checks. [Degree-spectrum and finer checkpoint method](docs/DEGREE_AND_CHECKPOINT.md). Full n=9 and n=10 spectra were reproduced by the hybrid. For n=14, p=28, five separate modular arithmetic runs and CRT reconstructed the full coefficient exactly; [numeric certificate](experimental/results/n14_p28_crt_certificate.json). The five runs reuse the recurrence, so they are an arithmetic cross-check, not a distinct full counting algorithm.
 
 ## Exact results
 

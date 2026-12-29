@@ -201,3 +201,114 @@ n=9: 6939097800033895442470737 PASS
 n=11: endpoint-only {20: 1, 21: 23421635840}; no full count asserted
 n=23: endpoint-only {44: 1, 45: 62132127723530503553171603456}; no full count asserted
 Hybrid validation passed.
+
+=== degree8 ===
+n=8 score=14 count=1 degree_multisets=1 states=0 elapsed=0.00176964s
+n=8 score=15 count=2956688 degree_multisets=1 states=9 elapsed=0.00189737s
+n=8 score=16 count=2164571682140 degree_multisets=15 states=264 elapsed=0.00259152s
+n=8 score=17 count=15362315297194432 degree_multisets=10 states=2480 elapsed=0.0107542s
+n=8 score=18 count=1539621478666647502 degree_multisets=33 states=15520 elapsed=0.119043s
+n=8 score=19 count=1870244008685561824 degree_multisets=10 states=20142 elapsed=0.22987s
+n=8 score=20 count=13847347781320536 degree_multisets=1 states=20387 elapsed=0.234922s
+n=8 score=21 count=2046320373120 degree_multisets=1 states=20418 elapsed=0.23509s
+TOTAL 3439079361325736243
+calls=2058895 hits=452391
+
+=== degree9 ===
+n=9 score=16 count=1 degree_multisets=1 states=0 elapsed=0.00868579s
+n=9 score=17 count=53231104 degree_multisets=1 states=12 elapsed=0.00907007s
+n=9 score=18 count=1095731251521760 degree_multisets=23 states=845 elapsed=0.0232305s
+n=9 score=19 count=140771973870352448512 degree_multisets=18 states=12324 elapsed=0.160362s
+n=9 score=20 count=230458914546555229231984 degree_multisets=43 states=160562 elapsed=4.59879s
+n=9 score=21 count=5447852398374665336286208 degree_multisets=43 states=397757 elapsed=31.568s
+n=9 score=22 count=1259626299678314393779072 degree_multisets=18 states=440922 elapsed=35.2851s
+n=9 score=23 count=1019396706537123610624 degree_multisets=1 states=441286 elapsed=35.2959s
+n=9 score=24 count=17658221702361472 degree_multisets=1 states=441357 elapsed=35.2964s
+TOTAL 6939097800033895442470737
+calls=125153499 hits=31904626
+
+=== degree14-38 ===
+n=14 score=38 count=4260671198746540853546885757527114881089959295164127824 degree_multisets=1 states=687002 elapsed=167.239s
+TOTAL 4260671198746540853546885757527114881089959295164127824
+calls=368805728 hits=109310266
+
+=== root-regression ===
+n=8, p=18: 0/46 branches saved
+n=8 p=18 branch 1/46: 0_0_6_0_0_1; elapsed=0.43051s
+n=8 p=18 branch 2/46: 0_0_5_0_2_0; elapsed=0.431304s
+n=8 p=18 branch 3/46: 0_1_4_1_0_1; elapsed=0.434953s
+n=8 p=18 branch 4/46: 0_2_2_0_3_0; elapsed=0.436196s
+n=8 p=18 branch 5/46: 1_0_3_0_3_0; elapsed=0.437317s
+n=8 p=18 branch 6/46: 1_0_4_0_1_1; elapsed=0.439142s
+n=8 p=18 branch 7/46: 0_2_3_0_1_1; elapsed=0.440276s
+n=8 p=18 branch 8/46: 0_1_3_1_2_0; elapsed=0.440623s
+n=8 p=18 branch 9/46: 0_0_4_2_1_0; elapsed=0.440932s
+n=8 p=18 branch 10/46: 0_0_3_4_0_0; elapsed=0.442623s
+n=8 p=18 branch 11/46: 2_0_3_0_0_2; elapsed=0.443682s
+n=8 p=18 branch 12/46: 1_0_2_2_2_0; elapsed=0.444561s
+n=8 p=18 branch 13/46: 2_0_0_4_0_1; elapsed=0.447245s
+n=8 p=18 branch 14/46: 0_3_1_1_1_1; elapsed=0.450759s
+n=8 p=18 branch 15/46: 1_2_2_0_0_2; elapsed=0.451596s
+n=8 p=18 branch 16/46: 1_2_0_0_4_0; elapsed=0.451752s
+n=8 p=18 branch 17/46: 1_0_3_2_0_1; elapsed=0.451995s
+n=8 p=18 branch 18/46: 1_2_1_0_2_1; elapsed=0.452541s
+n=8 p=18 branch 19/46: 1_1_2_1_1_1; elapsed=0.453134s
+n=8 p=18 branch 20/46: 0_3_0_1_3_0; elapsed=0.453198s
+n=8 p=18 branch 21/46: 2_0_2_0_2_1; elapsed=0.455087s
+n=8 p=18 branch 22/46: 0_2_2_2_0_1; elapsed=0.458052s
+n=8 p=18 branch 23/46: 4_0_0_0_0_3; elapsed=0.458694s
+n=8 p=18 branch 24/46: 1_0_0_6_0_0; elapsed=0.458757s
+n=8 p=18 branch 25/46: 0_1_2_3_1_0; elapsed=0.458875s
+n=8 p=18 branch 26/46: 0_4_1_0_0_2; elapsed=0.460212s
+n=8 p=18 branch 27/46: 1_1_1_1_3_0; elapsed=0.460345s
+n=8 p=18 branch 28/46: 0_4_0_0_2_1; elapsed=0.460411s
+n=8 p=18 branch 29/46: 2_0_1_0_4_0; elapsed=0.460462s
+n=8 p=18 branch 30/46: 0_2_1_2_2_0; elapsed=0.460653s
+n=8 p=18 branch 31/46: 3_0_0_2_0_2; elapsed=0.4611s
+n=8 p=18 branch 32/46: 2_0_1_2_1_1; elapsed=0.462153s
+n=8 p=18 branch 33/46: 1_1_0_3_2_0; elapsed=0.462206s
+n=8 p=18 branch 34/46: 3_0_0_0_3_1; elapsed=0.462365s
+n=8 p=18 branch 35/46: 0_3_0_3_0_1; elapsed=0.466433s
+n=8 p=18 branch 36/46: 1_2_0_2_1_1; elapsed=0.466678s
+n=8 p=18 branch 37/46: 2_1_0_1_2_1; elapsed=0.46693s
+n=8 p=18 branch 38/46: 2_0_0_2_3_0; elapsed=0.466974s
+n=8 p=18 branch 39/46: 2_2_0_0_1_2; elapsed=0.468409s
+n=8 p=18 branch 40/46: 1_1_1_3_0_1; elapsed=0.468531s
+n=8 p=18 branch 41/46: 3_0_1_0_1_2; elapsed=0.46883s
+n=8 p=18 branch 42/46: 0_1_1_5_0_0; elapsed=0.468954s
+n=8 p=18 branch 43/46: 0_2_0_4_1_0; elapsed=0.469062s
+n=8 p=18 branch 44/46: 1_3_0_1_0_2; elapsed=0.469186s
+n=8 p=18 branch 45/46: 1_0_1_4_1_0; elapsed=0.469217s
+n=8 p=18 branch 46/46: 2_1_1_1_0_2; elapsed=0.470587s
+BRANCH_RUN_COMPLETE
+{
+  "n": 8,
+  "score": 18,
+  "source_sha256": "47d8169bfdafb9cb1f13bc4727caa9a93b7e0ee03605d140967850bc9addefbd",
+  "branches_total": 46,
+  "branches_complete": 46,
+  "missing_branches": [],
+  "partial_sum": "1539621478666647502",
+  "status": "complete",
+  "count": "1539621478666647502"
+}
+
+=== mindraw9 ===
+n=9 score=16 count=1 states=0 elapsed=2.34819s
+n=9 score=17 count=53231104 states=0 elapsed=2.35189s
+n=9 score=18 count=1095731251521760 states=1180 elapsed=2.38671s
+n=9 score=19 count=140771973870352448512 states=6611 elapsed=2.99476s
+n=9 score=20 count=230458914546555229231984 states=23912 elapsed=5.11768s
+n=9 score=21 count=5447852398374665336286208 states=44752 elapsed=6.11985s
+n=9 score=22 count=1259626299678314393779072 states=61268 elapsed=8.78263s
+n=9 score=23 count=1019396706537123610624 states=61760 elapsed=8.78721s
+n=9 score=24 count=17658221702361472 states=61827 elapsed=8.78766s
+SCOPE full scores=16..24
+TOTAL 6939097800033895442470737
+memo_hits=11492041 dfs_calls=52949888 leaf_calls=20883648
+
+=== mindraw14-38 ===
+n=14 score=38 count=4260671198746540853546885757527114881089959295164127824 states=166994 elapsed=90.0126s
+SCOPE partial scores=38..38
+TOTAL 4260671198746540853546885757527114881089959295164127824
+memo_hits=117772205 dfs_calls=357866213 leaf_calls=118281334

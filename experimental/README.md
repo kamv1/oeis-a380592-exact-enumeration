@@ -9,7 +9,7 @@
 | 9 | 16–24 (all) | Hybrid spectrum exactly matches the established repository data |
 | 10 | 18–27 (all) | Hybrid spectrum exactly matches the established repository data |
 | 11 | 20–24, 29–30 | 7/11; 25–28 outstanding |
-| 14 | 26, 27, 28, 39 | 4/14; 29–38 outstanding |
+| 14 | 26, 27, 28, 38, 39 | 5/14; 29–37 outstanding |
 | 23 | 44, 45 | 2/23; 46–66 outstanding |
 
 All recorded counts and their evidence are in [partial_scores.csv](results/partial_scores.csv).
@@ -20,9 +20,10 @@ In particular, for the first milestone:
 |26|1|All draws|
 |27|409223147944832|Weighted derangements|
 |28|658159334825336030020572328064|Hybrid DP; mod 7 and 13; five-prime CRT arithmetic certificate|
+|38|4260671198746540853546885757527114881089959295164127824|Degree-spectrum and forced-minimum-draw scalar engines match; mod 7 and 13|
 |39|377362438996731353329256282026362716827887616|Hybrid DP, independent OEIS A007080 endpoint and residues|
 
-No full a(11), a(14), or a(23) is asserted. All four n=14 results satisfy independent prime-order action congruences. For n=23, N_23(44)=1 and N_23(45)=62132127723530503553171603456 follow from the exact endpoint identities. These are individual score slices, not total league counts.
+No full a(11), a(14), or a(23) is asserted. All five n=14 results satisfy independent prime-order action congruences. For n=23, N_23(44)=1 and N_23(45)=62132127723530503553171603456 follow from the exact endpoint identities. These are individual score slices, not total league counts.
 
 ## Hybrid design
 
@@ -63,6 +64,24 @@ python3 experimental/run_shards.py --n 14 --merge-only --output-dir n14_results
 ```
 
 The driver writes each completed score as an exact decimal string with source SHA-256, verifies available independent congruences, and skips valid completed JSON records on restart. An interruption of an in-progress score **does not** save its internal memo table; that score restarts. The merge emits a full a(n) only after every feasible score has a complete record with the same engine hash. An optional `--jobs` greater than 1 uses more CPU/memory, which can be substantial. No cloud resources or paid services are automatically provisioned by the code.
+
+## New: degree-spectrum verification and root-event checkpoints
+
+The [degree-spectrum engine](degree_spectrum.cpp) groups the complete win/loss degree distributions consistent with a common score, counts labeled pair outcomes by exact remaining win and loss targets, and restores the multinomial team-label factor. It reproduces n=1–9, including every n=9 coefficient, and completes the new n=14,p=38 count. The separate scalar engine with forced draw quotas reproduced the same 55-digit coefficient, with its own source hash and raw output. This is a different parametrization of exact elimination, rather than an entirely unrelated enumeration paradigm. See [DEGREE_AND_CHECKPOINT.md](../docs/DEGREE_AND_CHECKPOINT.md) and the [p=38 certificate](results/n14_p38_degree_certificate.json).
+
+```bash
+g++ -O3 -DNDEBUG -std=c++17 experimental/degree_spectrum.cpp -o degree_spectrum
+./degree_spectrum 14 38
+```
+
+For expensive interior scores, the new [root-shard driver](run_root_shards.py) saves each exact first-team outcome-multiset contribution. Even a score that has not finished can be resumed at the next unfinished root contribution; the memo within an interrupted contribution is not saved.
+
+```bash
+python3 experimental/run_root_shards.py --n 14 --score 30 --output-dir root_results
+python3 experimental/run_root_shards.py --n 14 --score 30 --output-dir root_results --merge-only
+```
+
+The optimized checkpoint engine adds a collision-free dense six-team memo and exact six-team kernel. The experimental minimum-draw engine additionally forces the remaining draw quotas when the mathematical equality in the method note holds. No default time limit is imposed. Full n=14 is not yet computed.
 
 ## Numerical certification
 

@@ -1,0 +1,26 @@
+{
+  "n": 14,
+  "common_points": 38,
+  "count": "4260671198746540853546885757527114881089959295164127824",
+  "method": "win-loss degree-spectrum recurrence",
+  "source_sha256": "2002d490cf1e573a4368ae5dd512b8caf3cae381b618072f3c5c17a41eb08aa7",
+  "output": "n=14 score=38 count=4260671198746540853546885757527114881089959295164127824 degree_multisets=1 states=687002 elapsed=167.239s\nTOTAL 4260671198746540853546885757527114881089959295164127824\ncalls=368805728 hits=109310266\n",
+  "checks": [
+    {
+      "prime": 7,
+      "residue": 4
+    },
+    {
+      "prime": 13,
+      "residue": 0
+    }
+  ],
+  "status": "complete score coefficient; not full a(14)",
+  "cross_check": {
+    "method": "scalar-score recurrence with forced-minimum-draw quota kernel",
+    "source_sha256": "18cf3873126f817011300b353e141fa49d4da9bacfa50664b515036773963c96",
+    "output": "n=14 score=38 count=4260671198746540853546885757527114881089959295164127824 states=166994 elapsed=90.0126s\nSCOPE partial scores=38..38\nTOTAL 4260671198746540853546885757527114881089959295164127824\nmemo_hits=117772205 dfs_calls=357866213 leaf_calls=118281334\n",
+    "count": "4260671198746540853546885757527114881089959295164127824",
+    "match": true
+  }
+}
