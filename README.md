@@ -8,6 +8,12 @@ An independently implemented, exact integer counting algorithm for the number of
 
 **[User manual (English / Türkçe)](docs/USER_MANUAL.md)** · **[Mathematical method](docs/METHOD.md)** · **[OEIS A380592](https://oeis.org/A380592)**
 
+## Abstract
+
+This open computational research project derives and implements an exact integer recurrence for equal-point double round-robin leagues. It reproduces the n=1–8 benchmark terms and independently enumerates n=9 and n=10. A separate Python test validates score-subtotal sums, the all-draw and no-draw endpoints, an independently derived weighted-permutation recurrence, and cyclic group-action congruences. Results, mathematical derivations, reference data and execution records are provided for independent reproduction and critical review.
+
+**[Scientific research note (English)](docs/RESEARCH_NOTE.md)** · **[Bilimsel özet (Türkçe)](docs/BILIMSEL_OZET_TR.md)** · **[Citation metadata](CITATION.cff)** · **[References (BibTeX)](REFERENCES.bib)**
+
 ## Exact results
 
 | Teams | Number of equal-point outcomes |
@@ -25,7 +31,25 @@ An independently implemented, exact integer counting algorithm for the number of
 
 The first eight values reproduce the existing OEIS benchmark terms. The n=9 result exactly matches the candidate reported by Mete and was independently recomputed by this implementation on 2026-12-28. The n=10 value was also independently computed; comparison with Mete's n=10 value is pending. This repository does not claim priority over other investigators or editorial acceptance of these extensions by OEIS.
 
-Initial observed CPU timings: approximately 7.02 s for n=9 and 111.88 s for n=10. These are indicative, machine-specific runs, not controlled hardware benchmarks.
+A fresh verification on 29 December 2026 reproduced all ten terms and the exact score-specific counts. Observed elapsed times were 5.422 s for n=9 and 133.382 s for n=10, using GCC 14.2.0 on a virtualized x86-64 AMD EPYC environment. See [execution record](data/verification_2026-12-29.json) and [environment and protocol](docs/REPRODUCIBILITY.md). These timings are illustrative, not a controlled hardware comparison.
+
+## Independent scientific checks
+
+| Check | n=9 | n=10 |
+|---|---:|---:|
+| All-draw endpoint | 1 | 1 |
+| Weighted derangements, one point above the minimum | 53231104 | 1064630304 |
+| No-draw endpoint (OEIS A007080) | 17658221702361472 | 569773219836965265152 |
+| Most frequent common score | 21 | 24 |
+| Probability under independent equiprobable match outcomes | 3.080155688020×10⁻¹⁰ | 1.386809362872×10⁻¹¹ |
+
+Cyclic fixed-point checks modulo 9 and 7 also pass for n=9. The independent tests use arbitrary-precision Python integers and run without the C++ engine:
+
+```bash
+python3 tests/scientific_checks.py
+```
+
+The checks support the result; congruences and endpoints alone do not prove the full count. The mathematical assumptions, proofs, literature attribution, scope and limitations are documented in the [research note](docs/RESEARCH_NOTE.md).
 
 ## Reproduce it
 
@@ -75,6 +99,12 @@ The final output line is `TOTAL <exact integer>`; the program also prints one co
 | `data/by_score.csv` | Exact score-specific subtotals for n=9,10 |
 | `docs/USER_MANUAL.md` | Usage instructions, in English and Turkish |
 | `docs/METHOD.md` | Counting recurrence and correctness rationale |
+| `docs/RESEARCH_NOTE.md` | Research question, mathematical proofs, results and limitations |
+| `docs/BILIMSEL_OZET_TR.md` | Turkish scientific summary |
+| `docs/REPRODUCIBILITY.md` | Build environment, verification protocol and evidence |
+| `tests/scientific_checks.py` | Independent mathematical cross-checks |
+| `data/verification_2026-12-29.json` | Fresh computation record, with source hash and timings |
+| `CITATION.cff` / `REFERENCES.bib` | Scholarly citation and bibliography metadata |
 
 ## Scope and reproducibility
 
@@ -88,6 +118,7 @@ The final output line is `TOTAL <exact integer>`; the program also prints one co
 
 - Rüdiger Jehn, Kester Habermann, Misha Lavrov (2025), *Number of ways that a football league can complete with all teams having the same number of points*, [arXiv:2503.14509](https://arxiv.org/abs/2503.14509).
 - [OEIS A380592](https://oeis.org/A380592), prior benchmark sequence and problem statement.
+- [OEIS A007080](https://oeis.org/A007080), independent labeled balanced digraph endpoint.
 - Mete, for reporting the candidate n=9 value that motivated this verification. His original algorithm is not included or claimed as the work of this project.
 - This independent implementation, notebook, and documentation were developed with AI assistance.
 

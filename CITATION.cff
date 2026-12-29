@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "Please cite this software repository and the original Jehn, Habermann and Lavrov (2025) preprint when using the enumeration."
+title: "OEIS A380592 exact enumeration and independent verification"
+type: software
+authors:
+  - name: "OEIS A380592 exact enumeration project contributors"
+repository-code: "https://github.com/kamv1/oeis-a380592-exact-enumeration"
+license: MIT
+keywords:
+  - enumerative combinatorics
+  - football score tables
+  - dynamic programming
+  - OEIS A380592
+abstract: "Reproducible exact enumeration of equal-point labeled double round-robin football leagues through ten teams, with score-level data and independent combinatorial cross-checks."
+references:
+  - type: article
+    title: "Number of ways that a football league can complete with all teams having the same number of points"
+    authors:
+      - family-names: Jehn
+        given-names: Rüdiger
+      - family-names: Habermann
+        given-names: Kester
+      - family-names: Lavrov
+        given-names: Misha
+    year: 2025
+    url: "https://arxiv.org/abs/2503.14509"

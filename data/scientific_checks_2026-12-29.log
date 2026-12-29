@@ -1,0 +1,17 @@
+PASS: n=9 all feasible scores
+PASS: n=9 exact subtotal sum
+PASS: n=9 nonnegative bounded counts
+PASS: n=9 all-draw endpoint
+PASS: n=9 weighted derangement identity: 53231104
+PASS: n=9 A007080 no-draw endpoint
+n=9: uniform-model tie probability=3.080155688020E-10; modal score=21; conditional share=78.50952033%
+PASS: n=10 all feasible scores
+PASS: n=10 exact subtotal sum
+PASS: n=10 nonnegative bounded counts
+PASS: n=10 all-draw endpoint
+PASS: n=10 weighted derangement identity: 1064630304
+PASS: n=10 A007080 no-draw endpoint
+n=10: uniform-model tie probability=1.386809362872E-11; modal score=24; conditional share=81.42314734%
+PASS: n=9 mod 9; Fix(tau^3)=925386741
+PASS: n=9 mod 7; Fix(7-cycle)=1305
+All scientific cross-checks passed.

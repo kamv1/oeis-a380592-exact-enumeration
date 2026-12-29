@@ -18,6 +18,8 @@ jobs:
       - uses: actions/checkout@v4
       - name: Verify n=1 through 9
         run: python3 verify.py --max-n 9
+      - name: Independent scientific cross-checks
+        run: python3 tests/scientific_checks.py
       - name: Verify n=10 (optional)
         if: github.event_name == 'workflow_dispatch' && inputs.include_n10
         run: python3 verify.py --min-n 10 --max-n 10
