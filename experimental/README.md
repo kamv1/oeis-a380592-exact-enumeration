@@ -19,7 +19,7 @@ In particular, for the first milestone:
 |---:|---:|---|
 |26|1|All draws|
 |27|409223147944832|Weighted derangements|
-|28|658159334825336030020572328064|Hybrid DP; independent residues mod 7 and 13 match|
+|28|658159334825336030020572328064|Hybrid DP; mod 7 and 13; five-prime CRT arithmetic certificate|
 |39|377362438996731353329256282026362716827887616|Hybrid DP, independent OEIS A007080 endpoint and residues|
 
 No full a(11), a(14), or a(23) is asserted. All four n=14 results satisfy independent prime-order action congruences. For n=23, N_23(44)=1 and N_23(45)=62132127723530503553171603456 follow from the exact endpoint identities. These are individual score slices, not total league counts.
@@ -72,7 +72,7 @@ The driver writes each completed score as an exact decimal string with source SH
 python3 experimental/verify_modular.py --n 14 --score 28 --expected 658159334825336030020572328064
 ```
 
-This performs multiple complete modular computations, potentially lengthy, without an automatic deadline. It verifies arithmetic independently, but reuses the same combinatorial recurrence. Fourier–CRT is separately implemented and genuinely algorithm-independent.
+Five independent prime-modulus arithmetic executions have already reconstructed this coefficient exactly; see the [certificate](results/n14_p28_crt_certificate.json). The command performs multiple complete modular computations, potentially lengthy, without an automatic deadline. It verifies arithmetic independently, but reuses the same combinatorial recurrence. Fourier–CRT is separately implemented and genuinely algorithm-independent.
 
 ## Milestone gates
 

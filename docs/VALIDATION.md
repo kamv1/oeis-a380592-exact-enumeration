@@ -12,7 +12,7 @@ The purpose of validation is not merely to check that the magnitude appears plau
 | Baseline vs hybrid recurrence | Every score at n=9,10; n=11 p=22,23 | Regression / implementation consistency; same underlying recurrence |
 | Weighted derangement and Eulerian digraph endpoints | n=14 p=26,27,39 | Independently calculated identities or external endpoint benchmark |
 | Independent fixture-orbit enumeration | n=14 all scores, modulo 7 and 13; prime n=11,13,23 | Necessary residues; never sufficient alone |
-| Multi-prime residual DP arithmetic | Modular engine and CRT reconstruction utility | Arithmetic certification; same residual recurrence |
+| Multi-prime residual DP arithmetic | Five-prime n=14 p=28 certificate completed | Arithmetic certification; same residual recurrence |
 | Independent external replication | Invited | Third-party implementation / review |
 
 ## 2. Exact score-specific integer bound
@@ -48,7 +48,17 @@ Two independent permutation actions provide the following numerical evidence:
 
 These imply N_14(28)≡65 (mod 91). Many other integers satisfy this condition, so it does not uniquely verify the decimal result. The exact count is produced by a mathematically justified enumeration; a full independent Fourier/CRT or other algorithm at n=14 has not yet been completed.
 
-The direct modular backend can reconstruct N_14(28) with five distinct primes near 10^9, whose product exceeds the 42-digit bound. Any independently obtained residues from those primes determine at most one nonnegative integer within the bound. Executing the recursive modular engine for these primes checks arithmetic against the multi-limb result; it still shares the combinatorial recurrence. For the strongest possible verification, compute the residues via an independent coefficient extraction algorithm.
+**Completed numerical certificate.** Five distinct prime-modulus runs of the separate arithmetic backend gave:
+
+| prime | computed residue |
+|---:|---:|
+|1000000007|27298613|
+|999999937|306711877|
+|999999929|872876464|
+|999999893|558229050|
+|999999883|76381157|
+
+Their product is 999999649000044501997649558037241001391982409, greater than the rigorous score-specific bound. CRT reconstruction is exactly 658159334825336030020572328064, matching the multi-limb count, all decimal digits. [Machine-readable certificate with raw outputs and source SHA-256](../experimental/results/n14_p28_crt_certificate.json). Any independently obtained residues from those primes determine at most one nonnegative integer within the bound. The completed recursive modular computations check arithmetic against the multi-limb result; it still shares the combinatorial recurrence. For the strongest possible verification, compute the residues via an independent coefficient extraction algorithm.
 
 ## 4. Reproducible commands
 

@@ -139,3 +139,65 @@ SCOPE partial scores=28..28
 TOTAL_MOD 27298613 modulus=1000000007
 memo_hits=15162099 dfs_calls=595905396 leaf_calls=249538089
 
+=== n14p28-mod-999999883 ===
+n=14 score=28 residue=76381157 states=57474 elapsed=52.2345s
+SCOPE partial scores=28..28
+TOTAL_MOD 76381157 modulus=999999883
+memo_hits=15162099 dfs_calls=595905396 leaf_calls=249538089
+
+=== n14p28-mod-999999893 ===
+n=14 score=28 residue=558229050 states=57474 elapsed=53.2863s
+SCOPE partial scores=28..28
+TOTAL_MOD 558229050 modulus=999999893
+memo_hits=15162099 dfs_calls=595905396 leaf_calls=249538089
+
+=== n14p28-mod-999999929 ===
+n=14 score=28 residue=872876464 states=57474 elapsed=51.9737s
+SCOPE partial scores=28..28
+TOTAL_MOD 872876464 modulus=999999929
+memo_hits=15162099 dfs_calls=595905396 leaf_calls=249538089
+
+=== n14p28-mod-999999937 ===
+n=14 score=28 residue=306711877 states=57474 elapsed=52.0578s
+SCOPE partial scores=28..28
+TOTAL_MOD 306711877 modulus=999999937
+memo_hits=15162099 dfs_calls=595905396 leaf_calls=249538089
+
+=== n14 p28 CRT ===
+{
+  "n": 14,
+  "common_points": 28,
+  "source_sha256": "5314e7363d42ec9b5d99b86c0352d0647ee92d52f7a5ae023158a65f65d9b8cb",
+  "method": "same residual recurrence, independent modular arithmetic backend",
+  "score_bound": "188579441901636007931534647931451652177920",
+  "moduli_product": "999999649000044501997649558037241001391982409",
+  "reconstructed_count": "658159334825336030020572328064",
+  "multi_limb_count": "658159334825336030020572328064",
+  "limitations": "Arithmetic certificate for a single score. Does not independently verify the combinatorial recurrence or full a(14)."
+}
+
+=== n6 p14 CRT regression ===
+q=999999937, residue=189018650, combined modulus=999999937
+q=999999929, residue=189018650, combined modulus=999999866000004473
+score-specific bound=9961891430400; combined modulus=999999866000004473; primes=2
+EXACT CRT RECONSTRUCTION n=6, p=14: 189018650
+
+=== final modular-backend regression ===
+n=1: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=1: 1 PASS
+n=2: exact Fourier-CRT spectrum matched (modulus 999999761)
+n=2: 3 PASS
+n=3: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=3: 27 PASS
+n=4: exact Fourier-CRT spectrum matched (modulus 999999937)
+n=4: 1083 PASS
+n=5: exact Fourier-CRT spectrum matched (modulus 999999172000147987)
+n=5: 296081 PASS
+n=6: exact Fourier-CRT spectrum matched (modulus 999999640000028431)
+n=6: 696779523 PASS
+n=7: 16503494334993 PASS
+n=8: 3439079361325736243 PASS
+n=9: 6939097800033895442470737 PASS
+n=11: endpoint-only {20: 1, 21: 23421635840}; no full count asserted
+n=23: endpoint-only {44: 1, 45: 62132127723530503553171603456}; no full count asserted
+Hybrid validation passed.

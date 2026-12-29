@@ -8,7 +8,7 @@ n,common_points,exact_count,evidence
 11,30,69280070663388783890248448,hybrid DP and OEIS A007080
 14,26,1,exact endpoint/weighted derangement
 14,27,409223147944832,exact endpoint/weighted derangement
-14,28,658159334825336030020572328064,hybrid exact DP
+14,28,658159334825336030020572328064,hybrid exact DP and five-prime CRT arithmetic certificate
 14,39,377362438996731353329256282026362716827887616,hybrid exact DP and OEIS A007080
 23,44,1,exact all-draw endpoint
 23,45,62132127723530503553171603456,exact weighted derangement
